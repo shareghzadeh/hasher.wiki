@@ -1,5 +1,5 @@
 
-                                        Welcome to the hasher wiki!
+                                           Welcome to the hasher wiki!
 
 ## How to Brute Force with Two Files
 if you have a file with random password (that is raw) and you want to brute force it with a file that has bunch of hashes(MD5 is supported yet) you need just run this command:
